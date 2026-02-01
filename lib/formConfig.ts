@@ -122,7 +122,15 @@ export const formConfig: FormTab[] = [
         label: "Country",
         type: "dropdown",
         required: true,
-        options: ["India", "USA", "UK", "Canada", "Australia", "Other"],
+        options: [
+          "Australia",
+          "Canada",
+          "India",
+          "Pakistan",
+          "UK",
+          "USA",
+          "Other",
+        ],
         placeholder: "Select country",
       },
       {
